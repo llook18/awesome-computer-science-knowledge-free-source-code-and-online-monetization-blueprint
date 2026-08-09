@@ -14,9 +14,9 @@ The demo site is designed to be **WYSIWYG**: what visitors see online is what th
 ## Online demo and download
 
 - Demo site: `https://youtip.online/`
-- Full package download: `DOWNLOAD_URL`
+- Full package download: `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
 
-Replace `DOWNLOAD_URL` with the public download URL provided by the project website.
+Replace `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` with the public download URL provided by the project website.
 
 ## Quick deployment
 
@@ -47,3 +47,4 @@ This is a generated static snapshot, not the original CMS source code. The publi
 ## License
 
 The static-site wrapper and deployment configuration may be reused under the license selected for this repository. Article text, images, trademarks, and third-party materials may have separate rights and must be reviewed independently.
+

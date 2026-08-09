@@ -14,9 +14,9 @@ YouTip 是一个完整、免费共享的英文开发者教程静态网站。GitH
 ## 在线演示与下载
 
 - 演示站：`https://youtip.online/`
-- 全站数据包下载：`DOWNLOAD_URL`
+- 全站数据包下载：`https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
 
-请将 `DOWNLOAD_URL` 替换为网站实际提供的公开下载地址。
+请将 `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` 替换为网站实际提供的公开下载地址。
 
 ## 快速部署
 
@@ -47,3 +47,4 @@ server {
 ## 许可说明
 
 静态站点包装和部署配置可以按照仓库选择的许可证使用。文章文字、图片、商标及其他第三方素材可能受独立授权条款约束，需要单独核查。
+
