@@ -48,3 +48,29 @@ This is a generated static snapshot, not the original CMS source code. The publi
 
 The static-site wrapper and deployment configuration may be reused under the license selected for this repository. Article text, images, trademarks, and third-party materials may have separate rights and must be reviewed independently.
 
+
+## Suggested repository setup for a new copy
+
+If you create a separate GitHub repository for this project, the following long-form metadata makes the purpose clear in search results and repository listings.
+
+**Repository name**
+
+```text
+awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint
+```
+
+Use hyphens between words. GitHub repository names must be unique within the account or organization, so choose an available variant if the exact name is already taken.
+
+**Description**
+
+```text
+A comprehensive, long-term updated knowledge base covering computer science, internet technologies, curated free source code repositories, and step-by-step complete solutions for making money online and monetization strategies.
+```
+
+**Topics**
+
+```text
+computer-science source-code free-source-code make-money-online monetization passive-income internet-business developer-roadmap
+```
+
+Add the topics individually in GitHub's repository settings. Keep the repository description factual, and review all included articles, images, external links, and licensing notices before public redistribution.

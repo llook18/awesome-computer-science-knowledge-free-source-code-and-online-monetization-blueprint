@@ -48,3 +48,29 @@ server {
 
 静态站点包装和部署配置可以按照仓库选择的许可证使用。文章文字、图片、商标及其他第三方素材可能受独立授权条款约束，需要单独核查。
 
+
+## 新仓库的推荐设置
+
+如果你要为这个项目重新创建一个 GitHub 仓库，建议使用下面的长名称、描述和 Topics 标签，让访客在搜索结果和仓库列表中更容易理解项目用途。
+
+**Repository name（仓库名称）**
+
+```text
+awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint
+```
+
+单词之间使用 `-` 连接。GitHub 仓库名称在账号或组织内必须唯一，如果名称已被占用，可以使用可用的变体。
+
+**Description（仓库描述）**
+
+```text
+A comprehensive, long-term updated knowledge base covering computer science, internet technologies, curated free source code repositories, and step-by-step complete solutions for making money online and monetization strategies.
+```
+
+**Topics（标签）**
+
+```text
+computer-science source-code free-source-code make-money-online monetization passive-income internet-business developer-roadmap
+```
+
+在 GitHub 仓库设置中逐项添加 Topics。仓库描述应保持准确；公开分发前，请检查文章、图片、外链、商标和第三方素材的授权及许可证信息。
