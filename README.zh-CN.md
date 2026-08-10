@@ -14,9 +14,9 @@ YouTip 是一个完整、免费共享的英文开发者教程静态网站。GitH
 ## 在线演示与下载
 
 - 演示站：`https://youtip.online/`
-- 全站数据包下载：`https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
+- 全站数据包下载：`https://github.com/llook18/awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
 
-请将 `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` 替换为网站实际提供的公开下载地址。
+请将 `https://github.com/llook18/awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` 替换为网站实际提供的公开下载地址。
 
 ## 快速部署
 
@@ -74,3 +74,4 @@ computer-science source-code free-source-code make-money-online monetization pas
 ```
 
 在 GitHub 仓库设置中逐项添加 Topics。仓库描述应保持准确；公开分发前，请检查文章、图片、外链、商标和第三方素材的授权及许可证信息。
+

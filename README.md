@@ -14,9 +14,9 @@ The demo site is designed to be **WYSIWYG**: what visitors see online is what th
 ## Online demo and download
 
 - Demo site: `https://youtip.online/`
-- Full package download: `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
+- Full package download: `https://github.com/llook18/awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz`
 
-Replace `https://github.com/llook18/youtip-static-site/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` with the public download URL provided by the project website.
+Replace `https://github.com/llook18/awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint/releases/download/v1.0.0/youtip-static-site-20260807.tar.gz` with the public download URL provided by the project website.
 
 ## Quick deployment
 
@@ -74,3 +74,4 @@ computer-science source-code free-source-code make-money-online monetization pas
 ```
 
 Add the topics individually in GitHub's repository settings. Keep the repository description factual, and review all included articles, images, external links, and licensing notices before public redistribution.
+
