@@ -1,4 +1,4 @@
-﻿# YouTip Static Personal Website
+﻿# YouTip Static Personal Website——awesome-computer-science-knowledge-free-source-code-and-online-monetization-blueprint
 
 YouTip is a complete, free-to-share English developer-learning website presented as a static demonstration site. The GitHub package is intended to reproduce the public demo experience as closely as possible.
 
